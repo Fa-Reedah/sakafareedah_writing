@@ -299,3 +299,21 @@ body input#search {
 .post > h2 {
   margin: 56px 0 28px;
 }
+
+/* Photo cards: a lighter shade, darkest where the words sit */
+.tile.photo[class*='tone-'],
+.project-art.photo[class*='tone-'] {
+  background-image: linear-gradient(rgb(16 16 16 / 30%), rgb(16 16 16 / 72%)), var(--art);
+  background-size: cover;
+  background-position: center;
+}
+#list a.photo[class*='tone-'],
+.feed a.photo[class*='tone-'] {
+  background-image: linear-gradient(rgb(16 16 16 / 44%), rgb(16 16 16 / 62%)), var(--art);
+  background-size: cover;
+  background-position: center;
+}
+.banner.photo[class*='tone-'] {
+  height: 240px;
+  background-image: var(--art);
+}

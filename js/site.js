@@ -51,6 +51,7 @@ function listing(items, key, type) {
           ),
         );
         a.className = `tone-${toneOf(i)}`;
+        dress(a, i.image);
         a.append(...[picture(i), text].filter(Boolean));
         const inside = extras.filter((x) => x.series === i.slug);
         if (!inside.length) return a;
@@ -104,7 +105,7 @@ function single(items) {
     ),
     el('p', '', p.summary),
   );
-  box.append(ownImage(p) ? picture(p) : el('div', `banner tone-${toneOf(p)}`));
+  box.append(ownImage(p) ? picture(p) : dress(el('div', `banner tone-${toneOf(p)}`), p.image));
   const body = el('div', 'body');
   body.innerHTML = p.body || '';
   box.append(body);
@@ -130,6 +131,7 @@ function single(items) {
         labelled('span', 'more', 'Read', x.onRequest ? 'lock' : 'book'),
       );
       a.className = `tone-${toneOf(x)}`;
+      dress(a, x.image);
       a.append(...[picture(x), t].filter(Boolean));
       list.append(a);
     });

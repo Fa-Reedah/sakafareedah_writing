@@ -36,4 +36,13 @@ const tones = { 'sales-retreat': 'sales', 'ib-email': 'email', loveth: 'health',
 const toneOf = (item) => tones[item.series || item.slug] || 'essay';
 
 // Generated covers are not shown in this design; a photo uploaded in the CMS still is.
-const ownImage = (item) => item.image && !/^media\/(covers|art)\//.test(item.image);
+const ownImage = (item) => item.image && !/^media\/(covers|art|photos)\//.test(item.image);
+
+// Photos in media/photos/ sit behind the card text, in place of the series artwork.
+const dress = (node, path) => {
+  if (!/^\/?media\/photos\//.test(path || '')) return node;
+  node.style.setProperty('--art', `url("${new URL(path.replace(/^\//, ''), location.href)}")`);
+  node.classList.add('photo');
+  return node;
+};
+document.querySelectorAll('[data-photo]').forEach((node) => dress(node, node.dataset.photo));

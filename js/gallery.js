@@ -3,7 +3,7 @@ function makeTile(type, item, label) {
   const tile = el('a', `tile tone-${toneOf(item)}`);
   tile.href = `post.html?type=${type}&id=${encodeURIComponent(item.slug)}`;
   tile.append(el('small', '', label), el('b', '', item.title));
-  return tile;
+  return dress(tile, item.image);
 }
 
 // Pieces of a series sit next to each other; single pieces follow.
