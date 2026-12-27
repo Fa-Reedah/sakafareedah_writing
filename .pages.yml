@@ -49,6 +49,7 @@ content:
       - { name: heading, label: "Heading on the alternative page", type: string }
       - { name: intro, label: Opening line, type: text }
       - { name: story, label: About you, type: rich-text, options: { format: html } }
+      - { name: cv, label: CV profile (short and formal), type: text }
       - { name: photo, label: Photo (optional), type: image }
   - name: experience
     label: Experience

@@ -317,3 +317,8 @@ body input#search {
   height: 240px;
   background-image: var(--art);
 }
+
+/* About story: the brand list and its links */
+body .about-story ul { padding-left: 20px; }
+body .about-story li { margin-bottom: 8px; }
+body .about-story a { color: var(--red); font-weight: 600; }

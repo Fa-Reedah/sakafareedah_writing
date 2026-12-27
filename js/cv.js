@@ -8,9 +8,7 @@ Promise.all(['site', 'about', 'experience', 'work', 'posts', 'letters'].map(load
   ([site, about, jobs, work, posts, letters]) => {
     document.querySelector('#cv-email').textContent = site.email;
     document.querySelector('#cv-phone').textContent = site.phone;
-    const story = el('div');
-    story.innerHTML = about.story || '';
-    document.querySelector('#cv-profile').textContent = `${about.intro} ${story.textContent}`;
+    document.querySelector('#cv-profile').textContent = about.cv || about.intro;
     document
       .querySelector('#cv-experience')
       .append(
