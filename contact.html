@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Let’s talk — Saka Fareedah</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css?v=43" />
+    <link rel="stylesheet" href="css/icons.css?v=43" />
+    <link rel="stylesheet" href="css/chrome.css?v=43" />
+    <link rel="stylesheet" href="css/theme.css?v=43" />
+      <link rel="stylesheet" href="css/cv.css?v=43" />
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <a class="brand" href="index.html">saka<i>.</i></a>
+      <nav aria-label="Main navigation">
+        <a href="portfolio.html">Portfolio</a><a href="work.html">Work</a><a href="blog.html">Writing</a
+        ><a href="cv.html">CV</a><a class="nav-talk" href="contact.html" aria-label="Let’s talk" title="Let’s talk"><i class="icon icon-chat" aria-hidden="true"></i></a>
+      </nav>
+    </header>
+    <main class="cv contact">
+      <h1>Let’s talk</h1>
+      <p id="sent" hidden>Thank you. Your message is on its way.</p>
+      <form id="talk" method="POST">
+        <label>Your name <input name="name" required autocomplete="name" /></label>
+        <label>Your email <input type="email" name="email" required autocomplete="email" /></label>
+        <label>Your message <textarea name="message" rows="6" required></textarea></label>
+        <input type="hidden" name="_subject" value="New message from your portfolio" />
+        <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off" />
+        <button type="submit">Send message</button>
+      </form>
+    </main>
+    <footer class="site-footer">
+      <span>Saka Fareedah — writer and brand storyteller</span>
+      <div>
+        <a href="#" data-link="linkedin"><i class="icon icon-linkedin" aria-hidden="true"></i> LinkedIn</a
+        ><a href="#" data-link="phone"><i class="icon icon-phone" aria-hidden="true"></i> Call</a
+        ><a href="#" data-link="email"><i class="icon icon-mail" aria-hidden="true"></i> Email</a>
+      </div>
+      <small>© 2026 Saka Fareedah</small>
+    </footer>
+    <script src="js/common.js?v=43"></script>
+    <script src="js/contact.js?v=43"></script>
+  </body>
+</html>

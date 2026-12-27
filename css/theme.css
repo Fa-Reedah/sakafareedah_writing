@@ -59,19 +59,24 @@ div.project-art {
   --tone-ink: #fff;
 }
 .tone-sales {
-  --art: url('../media/art/sales-retreat.jpg');
+  --art: none;
+  --tone: #5a2f2d;
 }
 .tone-email {
-  --art: url('../media/art/ib-email.jpg');
+  --art: none;
+  --tone: #2c3a4a;
 }
 .tone-health {
-  --art: url('../media/art/loveth.jpg');
+  --art: none;
+  --tone: #33443a;
 }
 .tone-tax {
-  --art: url('../media/art/est-audit.jpg');
+  --art: none;
+  --tone: #4a4130;
 }
 .tone-essay {
-  --art: url('../media/art/essays.jpg');
+  --art: none;
+  --tone: #35322e;
 }
 .tile[class*='tone-'],
 #list a[class*='tone-'],
@@ -332,4 +337,57 @@ body .about-story a { color: var(--red); font-weight: 600; }
   color: #fff;
   font-size: 16px;
   text-decoration: none;
+}
+
+/* Cards carry a label and a title only */
+#list a[class*='tone-'] :is(p, .more),
+.feed a[class*='tone-'] :is(p, .more),
+.project-art strong {
+  display: none;
+}
+body .tile b {
+  font-size: 19px;
+}
+body .tile small {
+  font-size: 13px;
+}
+body #list h2,
+body .feed h2 {
+  font-size: 21px;
+}
+
+/* Header icon link, CV button under headings, message form */
+.site-header .nav-talk .icon {
+  width: 22px;
+  height: 22px;
+}
+h1 + .cv-link {
+  margin-top: 16px;
+}
+.landing > .cv-link {
+  margin-bottom: 24px;
+}
+.contact form {
+  display: grid;
+  gap: 16px;
+}
+.contact label {
+  display: grid;
+  gap: 6px;
+}
+.contact input,
+.contact textarea {
+  font: inherit;
+  font-size: 17px;
+  padding: 12px 14px;
+  border: 1px solid #c9c6bd;
+  border-radius: 12px;
+  background: #fff;
+}
+.contact button {
+  justify-self: start;
+  background: var(--ink);
+  color: #fff;
+  font-size: 17px;
+  padding: 12px 24px;
 }
