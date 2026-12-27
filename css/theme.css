@@ -391,3 +391,14 @@ h1 + .cv-link {
   font-size: 17px;
   padding: 12px 24px;
 }
+
+/* Current page: its menu link turns red; on the home page "saka" turns black */
+body .site-header nav a[aria-current='page'] {
+  color: var(--red);
+}
+body .site-header .brand[aria-current='page'] {
+  color: var(--ink);
+}
+body .site-header .brand[aria-current='page'] i {
+  color: var(--red);
+}

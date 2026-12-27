@@ -46,3 +46,11 @@ const dress = (node, path) => {
   return node;
 };
 document.querySelectorAll('[data-photo]').forEach((node) => dress(node, node.dataset.photo));
+
+// Highlight the menu link for the page you are on.
+(() => {
+  const params = new URLSearchParams(location.search);
+  let page = location.pathname.split('/').pop() || 'index.html';
+  if (page === 'post.html') page = params.get('type') === 'work' ? 'work.html' : 'blog.html';
+  document.querySelector(`.site-header a[href="${page}"]`)?.setAttribute('aria-current', 'page');
+})();
