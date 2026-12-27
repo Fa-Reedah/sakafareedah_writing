@@ -41,7 +41,7 @@
     "series": "loveth",
     "onRequest": true,
     "date": "",
-    "image": "media/covers/mental-balance.jpg",
+    "image": "media/photos/loveth.jpg",
     "summary": "On doom scrolling and what it does to mental health."
   },
   {
@@ -53,7 +53,7 @@
     "series": "loveth",
     "onRequest": true,
     "date": "",
-    "image": "media/covers/chatgpt-health.jpg",
+    "image": "media/photos/loveth.jpg",
     "summary": "What to trust, and what not to, when you ask AI about your health."
   },
   {
@@ -65,7 +65,7 @@
     "series": "loveth",
     "onRequest": true,
     "date": "",
-    "image": "media/covers/mental-rest.jpg",
+    "image": "media/photos/loveth.jpg",
     "summary": "The quiet signals of an exhausted mind."
   },
   {
@@ -77,7 +77,7 @@
     "series": "loveth",
     "onRequest": true,
     "date": "",
-    "image": "media/covers/december-health-cover.jpg",
+    "image": "media/photos/loveth.jpg",
     "summary": "Why health cover belongs in the holiday budget."
   },
   {
@@ -89,7 +89,7 @@
     "series": "est-audit",
     "onRequest": true,
     "date": "",
-    "image": "media/covers/tax-reform-2025.jpg",
+    "image": "media/photos/est-audit.jpg",
     "summary": "What the reform means for small businesses."
   },
   {
@@ -101,7 +101,7 @@
     "series": "est-audit",
     "onRequest": true,
     "date": "",
-    "image": "media/covers/compliance-credibility.jpg",
+    "image": "media/photos/est-audit.jpg",
     "summary": "How compliance opens doors for growing businesses."
   }
 ]
