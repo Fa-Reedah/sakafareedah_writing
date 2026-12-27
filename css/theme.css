@@ -322,3 +322,14 @@ body input#search {
 body .about-story ul { padding-left: 20px; }
 body .about-story li { margin-bottom: 8px; }
 body .about-story a { color: var(--red); font-weight: 600; }
+
+.cv-link {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 11px 20px;
+  border-radius: 30px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+}
