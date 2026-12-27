@@ -285,3 +285,17 @@ body input#search {
     font-size: 28px;
   }
 }
+
+/* Pieces listed inside a project page */
+.post .feed {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.post .feed a {
+  display: block;
+}
+.post > h2 {
+  margin: 56px 0 28px;
+}
