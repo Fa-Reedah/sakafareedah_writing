@@ -67,7 +67,111 @@
   font-style: normal;
   color: var(--red);
 }
-/* The Portfolio page's <main> has no side padding, so its headline needs its own. */
-main#home > .cover {
+.intro-arrow {
+  position: relative;
+  margin-top: 36px;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  animation: nudge 1.4s ease-in-out infinite;
+}
+.intro-arrow .icon {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+}
+.covered {
+  overflow: hidden;
+}
+.covered .site-header,
+.covered .site-footer,
+.covered main > :not(.cover) {
+  display: none;
+}
+.covered .cover {
+  margin: 0;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.opened .site-header {
+  animation: rise 0.9s ease 0.35s both;
+  position: relative;
+  z-index: 5;
+}
+.opened main > :not(.cover) {
+  animation: appear 0.9s ease 0.35s both;
+}
+.opened main {
+  min-height: 100vh;
+}
+.ring {
+  position: absolute;
+  inset: -10px;
+  width: calc(100% + 20px);
+  height: calc(100% + 20px);
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+.ring circle {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-dasharray: 100;
+  animation: countdown 2s linear forwards;
+}
+@keyframes nudge {
+  50% {
+    translate: 0 10px;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes countdown {
+  to {
+    stroke-dashoffset: 100;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-arrow,
+  .opened .site-header,
+  .opened main > :not(.cover) {
+    animation: none;
+  }
+}
+
+/* The Portfolio page's <main> has no side padding, so its opened headline needs its own. */
+.opened main#home > .cover {
   padding: 0 5vw;
+}
+
+/* The pen belongs to the opening screen only; it leaves once the page is open. */
+body:not(.covered) .intro-arrow {
+  display: none;
 }
